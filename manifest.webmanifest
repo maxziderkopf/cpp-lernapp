@@ -1,0 +1,42 @@
+{
+  "id": "/cpp-lernapp/",
+  "name": "C++ Lernapp – Syntax, Aufgaben & Minispiele",
+  "short_name": "C++ Lernen",
+  "description": "Interaktive Lernapp für C++: Syntax-Kurs, Quiz, Minispiele, Übungsaufgaben mit Lösungen und Referenz – offline nutzbar.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#12101f",
+  "theme_color": "#1b1830",
+  "lang": "de",
+  "dir": "ltr",
+  "categories": ["education", "productivity", "developer"],
+  "icons": [
+    { "src": "icons/icon-64.png", "sizes": "64x64", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Weiterlernen",
+      "short_name": "Lernen",
+      "url": "./index.html#/lernen",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Minispiele",
+      "short_name": "Spiele",
+      "url": "./index.html#/spiele",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Aufgaben",
+      "short_name": "Aufgaben",
+      "url": "./index.html#/aufgaben",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
